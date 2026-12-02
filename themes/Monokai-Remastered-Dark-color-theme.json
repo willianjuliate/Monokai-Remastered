@@ -5,6 +5,8 @@
 	"colors": {
 		"editor.background": "#121314",
 		"editor.foreground": "#E6E6E3",
+		"editorIndentGuide.background1": "#28282b",
+		"editorIndentGuide.activeBackground1": "#28282b",
 		"editor.selectionHighlightBackground": "#575b6180",
 		"editor.selectionBackground": "#878b9180",
 		"editor.wordHighlightBackground": "#4a4a7680",
@@ -138,6 +140,38 @@
 			],
 			"settings": {
 				"foreground": "#AE81FF"
+			}
+		},
+		{
+			"name": "PHP Keywords",
+			"scope": [
+				"keyword.control.php",
+				"keyword.other.namespace.php",
+				"storage.type.php",
+				"storage.modifier.php"
+			],
+			"settings": {
+				"foreground": "#ff6583"
+			}
+		},
+		{
+			"name": "PHP Types",
+			"scope": [
+				"entity.name.type.class.php",
+				"entity.name.type.interface.php",
+				"entity.name.type.trait.php",
+				"entity.name.type.enum.php",
+				"support.type.php"
+			],
+			"settings": {
+				"foreground": "#78dce8"
+			}
+		},
+		{
+			"name": "PHP Functions",
+			"scope": "entity.name.function.php",
+			"settings": {
+				"foreground": "#a3d97c"
 			}
 		},
 		{
@@ -539,6 +573,13 @@
 			"scope": "variable.language, keyword.other.this, keyword.other.base, keyword.other.value",
 			"settings": {
 				"foreground": "#ff9767"
+			}
+		},
+		{
+			"name": "PHP this variable",
+			"scope": "variable.language.this.php, variable.language.php",
+			"settings": {
+				"foreground": "#E6E6E3"
 			}
 		},
 		// Second class C++ support

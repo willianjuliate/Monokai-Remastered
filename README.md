@@ -26,13 +26,12 @@ Monokai Remastered Dark & Light brings together a dark, cinematic palette and a 
 - Optimized for code readability in VS Code
 - Crisp editor surfaces, sidebars, tabs, and terminal styling
 - Consistent color rhythm across dark and light themes
-- Suitable for JavaScript, TypeScript, Python, Go, Rust, C#, Java, and more
+- Suitable for JavaScript, TypeScript, PHP, Python, Go, Rust, C#, Java, and more
 
 ## Recommended setup
 
 For the best experience, pair it with a modern monospace font such as:
 
-- [Monego](https://github.com/cseelus/monego)
 - [Source Code Pro](https://fonts.google.com/specimen/Source+Code+Pro)
 - [JetBrains Mono](https://www.jetbrains.com/pt-br/language-mono/)
 - [Fira Code](https://github.com/tonsky/FiraCode)
