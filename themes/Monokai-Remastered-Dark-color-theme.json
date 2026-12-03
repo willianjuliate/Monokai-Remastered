@@ -193,10 +193,7 @@
 			"name": "Template Definition",
 			"scope": [
 				"punctuation.definition.template-expression",
-				"punctuation.section.embedded",
-				"punctuation.definition.tag",
-				"punctuation.definition.tag.begin",
-				"punctuation.definition.tag.end"
+				"punctuation.section.embedded"
 			],
 			"settings": {
 				"foreground": "#ff6583"
@@ -352,6 +349,13 @@
 			}
 		},
 		{
+			"name": "Tag brackets",
+			"scope": "punctuation.definition.tag",
+			"settings": {
+				"foreground": "#85857D"
+			}
+		},
+		{
 			"name": "Tag attribute",
 			"scope": "entity.other.attribute-name",
 			"settings": {
@@ -365,7 +369,7 @@
 				"punctuation.section.embedded.end.php"
 			],
 			"settings": {
-				"foreground": "#ff6583"
+				"foreground": "#7DBBC4"
 			}
 		},
 		{
