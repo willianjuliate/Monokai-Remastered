@@ -105,7 +105,7 @@
 		"terminal.ansiBrightGreen": "#a3d97c",
 		"terminal.ansiBrightYellow": "#e2e22e",
 		"terminal.ansiBrightBlue": "#819aff",
-		"terminal.ansiBrightMagenta": "#AE81FF",
+		"terminal.ansiBrightMagenta": "#AB9DF2",
 		"terminal.ansiBrightCyan": "#78dce8",
 		"terminal.ansiBrightWhite": "#F2F2EE"
 	},
@@ -128,7 +128,7 @@
 			"name": "PHP Variable Dollar Sign",
 			"scope": "punctuation.definition.variable.php",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -136,10 +136,11 @@
 			"scope": [
 				"support.constant.core.php",
 				"support.constant.std.php",
-				"constant.language.php"
+				"constant.language.php",
+				"source.php support.constant"
 			],
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -212,7 +213,7 @@
 			"name": "Number",
 			"scope": "constant.numeric",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -226,14 +227,14 @@
 			"name": "Built-in constant",
 			"scope": "constant.language",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
 			"name": "User-defined constant",
 			"scope": "constant.character, constant.other",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -247,7 +248,7 @@
 			"name": "Sublime C# Enum Variable",
 			"scope": "entity.name.variable.enum-member",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -369,7 +370,8 @@
 				"punctuation.section.embedded.end.php"
 			],
 			"settings": {
-				"foreground": "#7DBBC4"
+				"foreground": "#E6E6E3",
+				"fontStyle": "italic"
 			}
 		},
 		{
@@ -438,7 +440,7 @@
 		{
 			"scope": "constant.numeric.line-number.find-in-files - match",
 			"settings": {
-				"foreground": "#AE81FFA0"
+				"foreground": "#AB9DF2A0"
 			}
 		},
 		{
@@ -515,7 +517,7 @@
 			"name": "Markdown Link Title/Description",
 			"scope": "string.other.link.title.markdown,string.other.link.description.markdown",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -632,7 +634,7 @@
 			"name": "Sublime C++ Non numeric suffix",
 			"scope": "keyword.other.unit.suffix.integer.cpp, keyword.other.unit.suffix.floating-point.cpp",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -737,7 +739,7 @@
 			"name": "Sublime C Non numeric suffix",
 			"scope": "keyword.other.unit.suffix.integer.c, keyword.other.unit.suffix.floating-point.c",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -825,7 +827,7 @@
 			"name": "Go constants",
 			"scope": "variable.other.constant.go",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -865,7 +867,7 @@
 			"name": "TS enum members",
 			"scope": "variable.other.enummember",
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		// Second class CSS support
@@ -898,7 +900,7 @@
 				"support.type.custom-property.name.css"
 			],
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -915,7 +917,7 @@
 				"entity.other.keyframe-offset.percentage.css"
 			],
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		// Second class HTML support
@@ -1035,7 +1037,7 @@
 				"entity.name.constant.java"
 			],
 			"settings": {
-				"foreground": "#AE81FF"
+				"foreground": "#AB9DF2"
 			}
 		},
 		{
@@ -1049,8 +1051,8 @@
 	"semanticTokenColors": {
 		"namespace:java": "#E6E6E3",
 		"namespace:go": "#E6E6E3",
-		"variable.readonly:go": "#AE81FF",
-		"variable.readonly.defaultLibrary:go": "#AE81FF",
+		"variable.readonly:go": "#AB9DF2",
+		"variable.readonly.defaultLibrary:go": "#AB9DF2",
 		"type.defaultLibrary:go": "#78dce8",
 		"typeParameter:go": "#78dce8",
 		"function.defaultLibrary:go": "#a3d97c",
