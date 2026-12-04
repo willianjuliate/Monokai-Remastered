@@ -6,6 +6,9 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Set Java imported type names to the neutral foreground color in both themes.
+- Refined the light theme with a softer gray-sepia palette and darker, readable status bar text.
+- Aligned PHP constant colors across both themes, including library constants, and italicized embedded PHP delimiters.
+- Retuned purple constant accents in the dark theme and adapted the matching colors for the light theme.
 
 ## [0.0.8] - 2026-10-14
 
